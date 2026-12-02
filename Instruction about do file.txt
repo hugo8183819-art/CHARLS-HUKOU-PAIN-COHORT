@@ -1,0 +1,11 @@
+All the Stata do-files for my data analysis are numbered. Please run them in numerical order. The purpose of each do-file is outlined below:
+
+panelcleaning_v2.do: Cleans the main panel dataset, excluding pain outcomes.
+
+Do-files 2–6: Clean the pain outcome data for each of the five waves separately.
+
+Do-file 7: Combines the five wave-specific pain outcome datasets into a unified panel dataset.
+
+Do-file 8: Merges the main panel dataset with the pain outcome panel dataset.
+
+Do-file 9: Generates several additional variables required for the analysis. All statistical analysis code is also included in this do-file.
